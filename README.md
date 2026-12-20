@@ -1,5 +1,4 @@
-
-<h1 style="text-align:centor;">Hello World ╰（‵□′）╯</h1>
+<h1>Hello World ╰（‵□′）╯</h1>
 <!--
 **Bashar-Rafa-2007/Bashar-Rafa-2007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
