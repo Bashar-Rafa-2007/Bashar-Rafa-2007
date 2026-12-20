@@ -1,5 +1,6 @@
-## Hi there 👋
-
+👋
+<h1>Hello World ⚡<img width="250" height="280" alt="DespicableMeMinionsGIF" src="https://github.com/user-attachments/assets/d01037be-0cc0-4a62-a8c9-35a8dc326c67" />
+</h1>
 <!--
 **Bashar-Rafa-2007/Bashar-Rafa-2007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
